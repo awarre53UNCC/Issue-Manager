@@ -1,0 +1,6 @@
+*1,New,Enhancement,Issue description1,null,false,
+-[New] This is a test issue.
+*2,New,Bug,Issue description2,null,false,
+-[New] This is a test issue.
+*3,New,Enhancement,Issue description3,null,false,
+-[New] This is a test issue.
